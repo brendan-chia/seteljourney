@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+/* Setel Journey: one central Setel-blue brand system with cool neutral surfaces. */
+@theme {
+  --color-setel-50: #F2FBFF;
+  --color-setel-100: #E6F7FF;
+  --color-setel-200: #BFEAFF;
+  --color-setel-300: #80D8FF;
+  --color-setel-400: #40C4FF;
+  --color-setel-500: #00B0FF;
+  --color-setel-600: #009CE3;
+  --color-setel-700: #00B0FF;
+  --color-setel-800: #008DCC;
+  --color-setel-900: #007DB5;
+  --color-setel-950: #0D2C49;
+  --color-slate-50: #F7F9FB;
+  --color-slate-100: #ECEEF1;
+  --color-slate-200: #E5E7EB;
+  --color-slate-300: #CCD6DF;
+  --color-slate-400: #9AA6B2;
+  --color-slate-500: #788494;
+  --color-slate-600: #525B65;
+  --color-slate-700: #414952;
+  --color-slate-800: #333333;
+  --color-slate-900: #2D333A;
+  --color-slate-950: #20262C;
+  --color-success-50: #EAF8F2;
+  --color-success-100: #CDEFE1;
+  --color-success-200: #A6E2CA;
+  --color-success-600: #00A86B;
+  --color-success-700: #008957;
+  --color-success-800: #006E46;
+  --color-success-900: #005337;
+  --color-success-950: #063D2B;
+  --color-warning-50: #FFF8E9;
+  --color-warning-100: #FDECC8;
+  --color-warning-200: #FBD991;
+  --color-warning-300: #F8C45A;
+  --color-warning-400: #F5A623;
+  --color-warning-500: #F5A623;
+  --color-warning-600: #F5A623;
+  --color-warning-700: #A86600;
+  --color-warning-800: #7A4C00;
+  --color-warning-900: #573700;
+  --color-error-50: #FDEEEE;
+  --color-error-100: #F8D4D4;
+  --color-error-200: #F1AAAA;
+  --color-error-300: #E87878;
+  --color-error-400: #DD4D4D;
+  --color-error-500: #CF2E2E;
+  --color-error-600: #CF2E2E;
+  --color-error-700: #A92323;
+  --color-error-800: #861C1C;
+  --color-error-900: #681616;
+}
+
+:root {
+  font-family: "Segoe UI Variable", "Segoe UI", Arial, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  color: #333333;
+  background: #F3F6FA;
+  --setel-primary: #00B0FF;
+  --setel-primary-hover: #008DCC;
+  --setel-primary-active: #007DB5;
+  --setel-primary-soft: #E6F7FF;
+  --setel-primary-subtle: #F2FBFF;
+  --setel-navy: #0D2C49;
+  --setel-charcoal: #2D333A;
+  --setel-text: #333333;
+  --setel-text-secondary: #525B65;
+  --setel-text-muted: #788494;
+  --setel-background: #F3F6FA;
+  --setel-surface: #FFFFFF;
+  --setel-surface-muted: #ECEEF1;
+  --setel-border: #E5E7EB;
+  --setel-border-strong: #CCD6DF;
+  --setel-success: #00A86B;
+  --setel-warning: #F5A623;
+  --setel-error: #CF2E2E;
+  --setel-info: #00B0FF;
+  --setel-nav: var(--setel-navy);
+  --setel-nav-raised: #123B5D;
+  --setel-primary-strong: var(--setel-primary-hover);
+  --setel-aqua: var(--setel-primary);
+  --setel-canvas: var(--setel-background);
+  --setel-panel: var(--setel-surface);
+  --setel-ink: var(--setel-text);
+  --setel-muted: var(--setel-text-muted);
+  --setel-grid: var(--setel-border-strong);
+  --setel-warning-edge: var(--setel-warning);
+  --setel-conflict-edge: var(--setel-error);
+  --setel-shadow: rgba(13, 44, 73, .10);
+  --setel-focus: rgba(0, 176, 255, .30);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; min-height: 100dvh; background: var(--setel-background); color: var(--setel-text); }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid var(--setel-focus); outline-offset: 2px; }
+button:active:not(:disabled) { transform: translateY(1px); }
+::selection { background: var(--setel-primary-soft); color: var(--setel-navy); }
+.scrollbar-thin { scrollbar-width: thin; scrollbar-color: var(--setel-border-strong) transparent; }
+.tabular-nums { font-variant-numeric: tabular-nums; }
+.bg-setel-700.text-white, .bg-setel-500.text-white, .bg-setel-400.text-white, .bg-setel-300.text-white { color: var(--setel-navy); }
+.react-flow__attribution { display: none; }
+.react-flow__controls { border: 1px solid var(--setel-border); box-shadow: 0 8px 24px var(--setel-shadow); overflow: hidden; }
+.react-flow__controls-button { border-bottom-color: var(--setel-border) !important; color: var(--setel-charcoal); }
+.react-flow__controls-button:hover { background: var(--setel-primary-soft); color: var(--setel-primary-hover); }
+.react-flow__edge-path { stroke: var(--setel-border-strong); stroke-width: 1.5; }
+.react-flow__handle { background: var(--setel-primary) !important; border-color: var(--setel-primary-soft) !important; opacity: .6; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+
+@media print {
+  @page { size: A4 landscape; margin: 12mm; }
+  body { background: #FFFFFF !important; color: var(--setel-charcoal) !important; }
+  .app-sidebar, .app-header, .print-hide, button, [role="button"] { display: none !important; }
+  .app-shell { padding-left: 0 !important; }
+  .app-main { max-width: none !important; padding: 0 !important; }
+  .print-review { border: 0 !important; box-shadow: none !important; background: #FFFFFF !important; }
+  .print-review h1, .print-review h2, .print-review h3 { color: var(--setel-primary-hover) !important; }
+  .print-review article, .print-review aside, .print-review > div { break-inside: avoid; }
+  .print-static { appearance: none; border: 0; color: var(--setel-charcoal) !important; }
+}

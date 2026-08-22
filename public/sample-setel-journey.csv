@@ -1,0 +1,24 @@
+event_id,effective_date,event_type,person_id,person_name,role_id,role_title,department,manager_person_id,manager_name,headcount,source,confidence,notes
+event-001,2022-01-17,PERSON_JOINED,person-aina-rahman,Aina Rahman,role-product-data-analyst,Data Analyst,Payments Platform,person-amir-hakim,Amir Hakim,1,January 2022 HRIS export,high,Aina joined the Payments Platform analytics team
+event-002,2022-07-11,PERSON_JOINED,person-daniel-tan,Daniel Tan,role-head-engineering,Head of Engineering,Engineering,person-amir-hakim,Amir Hakim,1,July 2022 HRIS export,high,Daniel joined to lead Engineering
+event-003,2023-02-06,PERSON_JOINED,person-kavitha-nair,Kavitha Nair,role-ev-charging-product-manager,EV Charging Product Manager,EV Charging,person-farah-lee,Farah Lee,1,February 2023 HRIS export,high,Kavitha joined EV Charging
+event-004,2023-06-01,ROLE_RENAMED,,,role-product-data-analyst,Product Data Analyst,Product Analytics,,,2,June 2023 organisation chart,high,Data Analyst was renamed Product Data Analyst
+event-005,2023-09-01,ROLE_CREATED,,,role-senior-data-analyst,Senior Data Analyst,Payments Platform,,,1,September 2023 workforce plan,high,Senior analytics capacity was approved
+event-006,2023-09-01,PERSON_PROMOTED,person-aina-rahman,Aina Rahman,role-senior-data-analyst,Senior Data Analyst,Payments Platform,person-amir-hakim,Amir Hakim,1,September 2023 HRIS export,high,Aina was promoted
+event-007,2024-07-01,ROLE_SPLIT,,,role-product-data-analyst,Product Data Analyst,Product Analytics,,,2,FY2025 operating model,high,Central Product Data split into two functions
+event-008,2024-07-01,ROLE_CREATED,,,role-product-analytics-lead,Product Analytics Lead,Product Analytics,,,1,FY2025 operating model,high,Product Analytics Lead was created
+event-009,2024-07-01,ROLE_CREATED,,,role-mobility-intelligence-lead,Mobility Intelligence Lead,Mobility Intelligence,,,1,FY2025 operating model,high,Mobility Intelligence Lead was created
+event-010,2024-11-01,ROLE_CREATED,,,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,,,1,November 2024 workforce plan,high,Senior Mobility Analyst was created
+event-011,2024-11-01,PERSON_TRANSFERRED,person-aina-rahman,Aina Rahman,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,person-amir-hakim,Amir Hakim,1,November 2024 HRIS export,high,Aina transferred from Payments Platform
+event-012,2025-03-01,MANAGER_CHANGED,person-aina-rahman,Aina Rahman,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,person-farah-lee,Farah Lee,1,March 2025 organisation chart,medium,Organisation chart records a 1 March manager change
+event-013,2025-03-15,MANAGER_CHANGED,person-aina-rahman,Aina Rahman,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,person-farah-lee,Farah Lee,1,Manager confirmation email,high,Manager confirmed a 15 March change
+event-014,2025-03-15,REPORTING_LINE_CHANGED,person-aina-rahman,Aina Rahman,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,person-farah-lee,Farah Lee,1,Manager confirmation email,high,Reporting line changed to Farah
+event-015,2025-08-01,HEADCOUNT_CHANGED,,,role-senior-mobility-analyst,Senior Mobility Analyst,Mobility Intelligence,,,2,August 2025 workforce plan,high,Approved headcount increased to two
+event-016,2025-12-19,PERSON_EXITED,person-jason-lim,Jason Lim,role-product-analytics-lead,Product Analytics Lead,Product Analytics,person-farah-lee,Farah Lee,1,December 2025 payroll roster,high,Jason left Setel
+event-017,2026-02-01,ROLE_MERGED,,,role-product-manager,Product Manager,Product Management,,,2,2026 product operating model,medium,Product manager pools were consolidated
+event-018,2026-06-01,ROLE_CREATED,,,role-ev-charging-platform-lead,EV Charging Platform Lead,EV Charging,,,1,June 2026 approved requisition,high,EV Charging leadership role was approved
+event-019,2026-07-01,HEADCOUNT_CHANGED,,,role-payments-platform-engineer,Payments Platform Engineer,Payments Platform,,,3,July 2026 workforce plan,high,Payments Platform received another position
+event-020,2026-08-01,REPORTING_LINE_CHANGED,person-kavitha-nair,Kavitha Nair,role-ev-charging-product-manager,EV Charging Product Manager,EV Charging,person-amir-hakim,Amir Hakim,1,Inferred from August meeting roster,low,Reporting line inferred from attendee hierarchy
+event-021,2022-04-04,PERSON_JOINED,person-farah-lee,Farah Lee,role-head-product-management,Head of Product Management,Product Management,person-amir-hakim,Amir Hakim,1,April 2022 HRIS export,high,Farah joined Product Management
+event-022,2023-09-18,PERSON_JOINED,person-jason-lim,Jason Lim,role-product-manager,Product Manager,Product Management,person-farah-lee,Farah Lee,1,September 2023 HRIS export,high,Jason joined Product Management
+event-023,2023-09-01,ROLE_CREATED,,,role-product-manager,Product Manager,Product Management,,,2,September 2023 workforce plan,high,Product Manager pool was approved
