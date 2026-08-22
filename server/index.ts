@@ -106,6 +106,26 @@ function normalizeProposal(proposal: z.infer<typeof proposalSchema>, source: str
     const warningIndex = warnings.indexOf(quoteWarning)
     if (warningIndex >= 0) warnings.splice(warningIndex, 1)
   }
+  const promotionPassage = source.match(/confirms that\s+([\s\S]{1,100}?)\s+is promoted from\s+([\s\S]{1,100}?)\s+to\s+([\s\S]{1,100}?),\s+effective\s+(\d{1,2}\s+[A-Za-z]+\s+\d{4})\./i)
+  if (promotionPassage) {
+    const [, personName, previousRole, newRole, effectiveDate] = promotionPassage
+    const parsedDate = new Date(`${effectiveDate} UTC`)
+    proposal.eventType = 'PERSON_PROMOTED'
+    proposal.personName = personName.replace(/\s+/g, ' ').trim()
+    proposal.previousRoleTitle = previousRole.replace(/\s+/g, ' ').trim()
+    proposal.newRoleTitle = newRole.replace(/\s+/g, ' ').trim()
+    proposal.headcountBefore = null
+    proposal.headcountAfter = null
+    proposal.supportingPassage = promotionPassage[0]
+    if (!Number.isNaN(parsedDate.getTime())) proposal.effectiveDate = parsedDate.toISOString().slice(0, 10)
+    for (const resolvedWarning of [
+      'The proposed supporting passage was not found verbatim in the document.',
+      'The effective date was not returned as an explicit ISO date.',
+    ]) {
+      const warningIndex = warnings.indexOf(resolvedWarning)
+      if (warningIndex >= 0) warnings.splice(warningIndex, 1)
+    }
+  }
   if (proposal.personName) {
     const matches = people.filter((person) => person.name.toLowerCase() === proposal.personName!.trim().toLowerCase())
     proposal.personId = matches.length === 1 ? matches[0].id : null
